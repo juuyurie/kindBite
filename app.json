@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "KindBite",
+    "slug": "kindbite",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kindbite.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "The app accesses your camera to let you take food photos.",
+        "NSPhotoLibraryUsageDescription": "The app accesses your photos to let you share food images.",
+        "NSLocationWhenInUseUsageDescription": "The app uses your location to show you nearby food shares. Your exact location is never shared."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.kindbite.app",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-font",
+      "expo-location",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to let you share food images.",
+          "cameraPermission": "The app accesses your camera to let you take food photos."
+        }
+      ]
+    ],
+    "extra": {
+      "ADVANCED_DP_URL": "https://60f6a8980edc.ngrok-free.app/api"
+    }
+  }
+}

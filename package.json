@@ -2,38 +2,51 @@
   "name": "kindbite",
   "version": "0.1.0",
   "private": true,
+  "main": "node_modules/expo/AppEntry.js",
   "dependencies": {
-    "@testing-library/dom": "^10.4.0",
-    "@testing-library/jest-dom": "^6.6.3",
-    "@testing-library/react": "^16.3.0",
-    "@testing-library/user-event": "^13.5.0",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0",
-    "react-scripts": "5.0.1",
-    "web-vitals": "^2.1.4"
+    "@expo/vector-icons": "^14.1.0",
+    "@react-native-async-storage/async-storage": "2.1.2",
+    "@react-native-community/blur": "^4.4.1",
+    "@react-native-community/datetimepicker": "^8.4.4",
+    "@react-native-community/netinfo": "^11.4.1",
+    "@react-navigation/bottom-tabs": "^6.5.11",
+    "@react-navigation/native": "^6.1.9",
+    "@react-navigation/stack": "^6.3.20",
+    "expo": "53.0.20",
+    "expo-blur": "^14.1.5",
+    "expo-camera": "~16.1.11",
+    "expo-file-system": "^18.1.11",
+    "expo-font": "^13.3.2",
+    "expo-image-picker": "^16.1.4",
+    "expo-jwt": "^1.8.2",
+    "expo-linear-gradient": "^14.1.5",
+    "expo-liquid-glass-view": "^0.1.8",
+    "expo-location": "^18.1.6",
+    "expo-status-bar": "^2.2.3",
+    "node-fetch": "^3.3.2",
+    "react": "19.0.0",
+    "react-native": "0.79.5",
+    "react-native-blur": "^3.2.2",
+    "react-native-gesture-handler": "~2.24.0",
+    "react-native-gifted-chat": "^2.8.1",
+    "react-native-keyboard-controller": "^1.18.5",
+    "react-native-modal-datetime-picker": "^18.0.0",
+    "react-native-reanimated": "~3.17.4",
+    "react-native-safe-area-context": "^5.4.0",
+    "react-native-screens": "~4.11.1",
+    "react-native-svg": "15.11.2",
+    "socket.io-client": "^4.8.1"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios"
   },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+  "devDependencies": {
+    "@react-native-community/cli": "^18.0.0",
+    "@types/react": "~19.0.10",
+    "@types/react-native": "^0.72.8",
+    "babel-preset-expo": "~13.0.0",
+    "typescript": "~5.8.3"
   }
 }
