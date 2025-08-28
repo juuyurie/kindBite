@@ -28,7 +28,7 @@ KindBite is a mobile application designed to help community members share surplu
 
 ## Tech Stack
 
-- **Frontend**: React Native
+- **Frontend**: React Native (Expo)
 - **Navigation**: React Navigation (Stack & Bottom Tabs)
 - **State Management**: React Hooks (useState, useEffect)
 - **Services**: Mock services for authentication, food management, and messaging
@@ -38,44 +38,62 @@ KindBite is a mobile application designed to help community members share surplu
 
 ```
 kindbite/
-├── App.js                          # Main app component
-├── package.json                    # Dependencies and scripts
+├── App.js                                  # Expo app entry
+├── app/
+│   └── (tabs)/
+│       ├── _layout.tsx                     # Tab layout
+│       └── index.tsx                       # Tab screens entry
+├── assets/                                 # App static assets
+│   ├── icon.png
+│   ├── splash.png
+│   └── ...
+├── docs/                                   # All project documentation
+│   ├── README.md                           # You are here
+│   └── *.md                                # Moved READMEs and guides
 ├── src/
-│   ├── components/                 # Reusable UI components
-│   │   ├── FoodCard.jsx           # Food item display card
-│   │   ├── MessageBubble.jsx      # Chat message component
-│   │   └── RequestButton.jsx      # Food request button
-│   ├── navigation/                 # Navigation configuration
-│   │   └── AppNavigator.jsx       # Main navigation setup
-│   ├── screens/                    # App screens
-│   │   ├── HomeScreen.jsx         # Food feed and map tabs
-│   │   ├── LoginScreen.jsx        # User authentication
-│   │   ├── SignupScreen.jsx       # User registration
-│   │   ├── PostFoodScreen.jsx     # Create food listings
-│   │   ├── FoodDetailScreen.jsx   # Food item details
-│   │   ├── MessagesScreen.jsx     # Chat conversations
-│   │   └── ProfileScreen.jsx      # User profile and management
-│   ├── services/                   # Business logic and API calls
-│   │   ├── authService.js         # Authentication operations
-│   │   ├── foodService.js         # Food listing management
-│   │   └── messagingService.js    # Messaging functionality
-│   └── utils/                      # Utility functions
-│       ├── constants.js           # App constants
-│       └── helpers.js             # Helper functions
+│   ├── assets/
+│   │   └── fonts/KindAvenueDemo.ttf
+│   ├── components/                         # Reusable UI components
+│   │   ├── FoodCard.jsx
+│   │   ├── MessageBubble.jsx
+│   │   └── RequestButton.jsx
+│   ├── navigation/
+│   │   └── AppNavigator.jsx
+│   ├── screens/
+│   │   ├── HomeScreen.jsx
+│   │   ├── LoginScreen.jsx
+│   │   ├── SignupScreen.jsx
+│   │   ├── PostFoodScreen.jsx
+│   │   ├── FoodDetailScreen.jsx
+│   │   ├── MessagesScreen.jsx
+│   │   ├── ChatScreen.jsx
+│   │   └── ProfileScreen.jsx
+│   ├── services/
+│   │   ├── authService.js
+│   │   ├── foodService.js
+│   │   ├── messagingService.js
+│   │   ├── communityService.js
+│   │   └── serviceRegistry.js
+│   └── utils/
+│       ├── constants.js
+│       ├── helpers.js
+│       └── fontLoader.js
+├── package.json                            # Dependencies and scripts
+└── tsconfig.json
 ```
 
 ## Getting Started
 
 ### Prerequisites
-- Node.js (v14 or higher)
+- Node.js 18+
 - npm or yarn
-- React Native development environment
+- Expo CLI (optional; `npx expo` works without global install)
 
 ### Installation
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/juuyurie/kindBite.git
    cd kindbite
    ```
 
@@ -84,7 +102,7 @@ kindbite/
    npm install
    ```
 
-3. **Start the development server**
+3. **Start the development server (Expo)**
    ```bash
    npm start
    ```
@@ -97,6 +115,29 @@ kindbite/
    # For Android
    npm run android
    ```
+
+### Scripts
+
+- `npm start`: Start Expo development server
+- `npm run ios`: Open in iOS Simulator
+- `npm run android`: Open in Android emulator
+
+### Documentation
+
+- All guides and READMEs were consolidated under `docs/`:
+  - `docs/BACKEND_CONNECTION_README.md`
+  - `docs/CAMERA_SETUP.md`
+  - `docs/COMMUNITY_API_README.md`
+  - `docs/INTERACTIVE_FEATURES_README.md`
+  - `docs/LIQUID_GLASS_USAGE.md`
+  - `docs/LIQUID_TAB_BAR_README.md`
+  - `docs/LOCATION_SCREEN_README.md`
+  - `docs/MESSAGING_SYSTEM_README.md`
+  - `docs/integration.md`
+
+### Repository
+
+- GitHub: https://github.com/juuyurie/kindBite
 
 ## Usage
 
